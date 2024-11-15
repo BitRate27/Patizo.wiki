@@ -2,5 +2,5 @@ Welcome to the Patizo wiki!
 
 Get the macos NDI runtime here...
 
-http://ndi.link/NDIRedistV6Apple
+https://ndi.link/NDIRedistV6Apple
 
